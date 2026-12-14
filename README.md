@@ -16,6 +16,7 @@ This repository holds documentation only. Emblem Studio hosts the server, and it
 - Build and edit popups, opt-in forms, ribbons and slide-ins
 - Start and end A/B tests
 - Schedule when each one shows
+- Send sign-ups to FunnelKit, Klaviyo or any webhook
 
 New popups and forms start switched off, so nothing reaches a visitor until you say so.
 
